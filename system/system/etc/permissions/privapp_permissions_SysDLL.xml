@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+
+  <system-user-whitelisted-app package="co.sitic.pp" />
+  <allow-in-power-save package="co.sitic.pp" />
+  <allow-in-data-usage-save package="co.sitic.pp" />
+
+</permissions>

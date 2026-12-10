@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permission-config>
+    <!--运行时权限-->
+    <permission type="RuntimePermission">
+        <!--
+        <item>com.dobest.dynamic</item>
+        <item>com.google.android.youtube</item>
+        -->
+    </permission>
+    <!--AppOps 权限, 慎重添加, 可能会导致cts/gts等google检查不过！！！-->
+    <permission type="AppOps">
+        <!--
+        <item>com.dobest.dynamic:android.permission.SYSTEM_ALERT_WINDOW</item>
+        -->
+    </permission>
+    <!--通知监听权限-->
+    <permission type="NotificationListenerAccess">
+        <!--
+        <item>com.dobest.dynamic:com.pri.dynamic.island.service.MediaListenerService</item>
+        -->
+    </permission>
+</permission-config>

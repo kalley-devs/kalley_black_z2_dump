@@ -1,0 +1,13 @@
+com.mediatek.vnet
+com.iflytek.inputmethod
+com.hugeland.cdsplus
+com.handmark.expressweather
+com.facebook.katana
+com.instagram.android
+com.facebook.orca
+com.clarodrive.android
+com.claro.claromusica.latam
+com.claropayco.aplicacion
+com.dla.android
+com.clarocolombia.miclaro
+com.whatsapp

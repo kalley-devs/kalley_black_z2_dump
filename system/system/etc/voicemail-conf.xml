@@ -1,0 +1,4 @@
+<!--?xml version='1.0' encoding='utf-8'?-->
+<voicemail>
+    <voicemail numeric="732101" carrier="Colombia" vmnumber="*123" vmtag="Buzon de voz" />
+</voicemail>

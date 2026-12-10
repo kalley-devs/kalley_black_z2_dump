@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><permissions>
+  
+  <privapp-permissions package="com.handmark.expressweather">
+    <permission name="android.permission.SET_WALLPAPER"/>
+    <permission name="android.permission.INTERNET"/>
+    <permission name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <permission name="android.permission.ACCESS_FINE_LOCATION"/>
+    <permission name="android.permission.ACCESS_NETWORK_STATE"/>
+	<permission name="android.permission.VIBRATE"/>
+	<permission name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+	<permission name="com.handmark.expressweather.FETCH_IP_LOCATION_FOR_WIDGET"/>
+	<permission name="android.permission.ACCESS_COARSE_UPDATES"/>
+	<permission name="android.permission.ACCESS_WIFI_STATE"/>
+	<permission name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
+	<permission name="android.permission.FOREGROUND_SERVICE"/>
+	<permission name="android.permission.CHANGE_NETWORK_STATE"/>
+	<permission name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <permission name="com.google.android.c2dm.permission.RECEIVE"/>
+    <permission name="android.permission.WAKE_LOCK"/>
+    <permission name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <permission name="android.permission.POST_NOTIFICATIONS"/>
+    <permission name="com.google.android.gms.permission.AD_ID"/>
+    
+    <permission name="com.handmark.expressweather.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <permission name="com.android.vending.BILLING"/>
+  </privapp-permissions>
+</permissions>
