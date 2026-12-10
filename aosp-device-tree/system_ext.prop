@@ -1,0 +1,5 @@
+# Miscellaneous
+ro.config.isolated_compilation_enabled=true
+ro.pri.browser_homepage=http://www.clarosva.com/co
+ro.system_ext.build.version.sdk_full=36.0
+

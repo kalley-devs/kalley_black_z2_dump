@@ -1,0 +1,24 @@
+# Miscellaneous
+persist.wm.extensions.enabled=true
+remote_provisioning.hostname=remoteprovisioning.googleapis.com
+remote_provisioning.strongbox.rkp_only=1
+remote_provisioning.tee.rkp_only=1
+ro.appsearch.feature.enable_isolated_storage=
+ro.com.android.mobiledata=true
+ro.com.google.acsa=true
+ro.com.google.clientidbase.am=android-americamovil-co
+ro.com.google.clientidbase.ms=android-americamovil-co-rvc3
+ro.com.google.clientidbase.vs=android-americamovil-co-rvc3
+ro.com.google.gmsversion=16_202603
+ro.com.google.lens.oem_camera_package=com.mediatek.camera
+ro.lockscreen.disable.default=true
+ro.odm.ram_expansion_array3=1
+ro.opa.eligible_device=true
+ro.pri.browser_homepage=http://www.clarosva.com/co
+ro.product.build.16k_page.enabled=false
+ro.product.build.no_bionic_page_size_macro=true
+ro.product.build.version.sdk_full=36.0
+ro.product.cpu.pagesize.max=16384
+ro.product.page_size=4096
+ro.setupwizard.rotation_locked=true
+

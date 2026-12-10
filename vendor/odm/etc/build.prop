@@ -1,0 +1,32 @@
+#  start
+####################################
+# from generate-common-build-props
+# These properties identify this partition image.
+####################################
+ro.product.odm.brand=Kalley
+ro.product.odm.device=Black_Z2
+ro.product.odm.manufacturer=Kalley
+ro.product.odm.model=Black Z2
+ro.product.odm.name=Black_Z2C
+ro.odm.product.cpu.abilist=arm64-v8a
+ro.odm.product.cpu.abilist32=
+ro.odm.product.cpu.abilist64=arm64-v8a
+ro.odm.build.date=Wed Jul  1 21:13:26 CST 2026
+ro.odm.build.date.utc=1782911606
+ro.odm.build.fingerprint=Kalley/Black_Z2C/Black_Z2:16/BP2A.250605.031.A3/1782911606:user/release-keys
+ro.odm.build.id=AP3A.240905.015.A2
+ro.odm.build.tags=release-keys
+ro.odm.build.type=user
+ro.odm.build.version.incremental=1782911606
+ro.odm.build.version.release=15
+ro.odm.build.version.release_or_codename=15
+ro.odm.build.version.sdk=35
+####################################
+# from variable ADDITIONAL_ODM_PROPERTIES
+####################################
+####################################
+# from variable PRODUCT_ODM_PROPERTIES
+####################################
+# end of file
+#  end
+
