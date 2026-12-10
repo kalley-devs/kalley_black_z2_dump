@@ -1,0 +1,20 @@
+## sys_mssi_64_64only_ww-user 16 BP2A.250605.031.A3 1782911606 release-keys
+- Manufacturer: kalley
+- Platform: mt6768
+- Codename: Black_Z2
+- Brand: Kalley
+- Flavor: sys_mssi_64_64only_ww-user
+- Release Version: 16
+- Kernel Version: 6.6.89
+- Id: BP2A.250605.031.A3
+- Incremental: 1782911606
+- Tags: release-keys
+- CPU Abilist: arm64-v8a
+- A/B Device: true
+- Treble Device: true
+- Locale: es-CO
+- Screen Density: 320
+- Fingerprint: Kalley/Black_Z2C/Black_Z2:16/BP2A.250605.031.A3/1782911606:user/release-keys
+- OTA version: 
+- Branch: sys_mssi_64_64only_ww-user-16-BP2A.250605.031.A3-1782911606-release-keys
+- Repo: kalley_black_z2_dump

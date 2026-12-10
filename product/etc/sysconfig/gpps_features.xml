@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <!-- GPPS integration Declare system feature string -->
+    <!-- Use this if GPPS Features APK is preloaded -->
+    <feature name="com.google.android.feature.GPP_SERVICE_COMPATIBLE" />
+</config>
