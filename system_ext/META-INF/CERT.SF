@@ -1,0 +1,26 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA-256-Digest-Manifest: Y1hun9I6Z4a5OsrUAApsSF9oGg6fR+Ymwk88ajE9ec8=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: Yst5RRXwgkErWZV8VUbTVdF38e0R7X3E90LxOgfEdpc=
+
+Name: apex_build_info.pb
+SHA-256-Digest: 6lbIxAK3AXjsdj70pZtpEhLGUtOfI5cqfQX428Vdw2w=
+
+Name: apex_manifest.pb
+SHA-256-Digest: pkU1NJ0MAOr725z5l5IfGRAd0tqMmUrkcsYH+K7vQRg=
+
+Name: apex_payload.img
+SHA-256-Digest: reBOEJOImNVPVwHtLT4SRCe6zKQV0OH5iVfjYu11Ufs=
+
+Name: apex_pubkey
+SHA-256-Digest: uEl6/AKqRT3sEhupX/mHtWxHb2IQMG02x0kaAnN3gnk=
+
+Name: assets/NOTICE.html.gz
+SHA-256-Digest: XgI5gCnh2huVIn/SmJGze4W9gA8/UzikRs3crtMb44w=
+
+Name: resources.arsc
+SHA-256-Digest: WI7ra9otg9dpCR3VQ1+hGvOUf/iB0oxzAf1HWkM8CU4=
+
